@@ -1,40 +1,115 @@
-✦ A little celebration
-01 · 01 · 2027
-A brand new chapter begins
-Happy New
-Year
-Zaryab ✨
-Here's to fresh beginnings, unexpected happiness, big dreams and moments worth remembering.
 
-Scroll for your surprise ↓
-The countdown to 2027
-A new year is almost here. Let the good moments begin.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Zaryab 💖</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ color:white;
+ text-align:center;
+ background:linear-gradient(135deg,#090b29,#42215f,#a83e76);
+ min-height:100vh;
+ overflow-x:hidden;
+}
+section{padding:65px 18px;min-height:100vh;display:flex;
+flex-direction:column;justify-content:center;align-items:center}
+h1{font-size:clamp(42px,10vw,75px);color:#ffe4a3;text-shadow:0 0 25px #ff9fcb}
+h2{font-size:35px;color:#ffdf9b}
+p{font-size:19px;line-height:1.8;max-width:600px}
+.card{background:#ffffff17;border:1px solid #ffffff40;
+border-radius:25px;padding:30px;max-width:700px;width:100%;
+box-shadow:0 15px 50px #0005;backdrop-filter:blur(10px)}
+button{border:0;border-radius:30px;padding:15px 25px;
+font-size:17px;font-weight:bold;background:#ffe1a0;
+color:#48244f;cursor:pointer;margin:12px}
+#letter{display:none;background:#fff0df;color:#633d55;
+padding:25px;border-radius:18px;max-width:550px}
+#letter p{color:#633d55}
+.heart{font-size:35px;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.3)}}
+.star{position:fixed;color:#fff6c9;pointer-events:none;
+animation:fall 5s linear infinite}
+@keyframes fall{from{transform:translateY(-10vh);opacity:1}
+to{transform:translateY(110vh);opacity:0}}
+.year{font-size:clamp(65px,15vw,110px);font-weight:bold;
+color:#ffdf8d;text-shadow:0 0 35px #ffb3c9}
+</style>
+</head>
+<body>
 
-02
-DAYS
-01
-HOURS
-46
-MINUTES
-44
-SECONDS
-There's a little note for you
-Tap the envelope to open your New Year wish.
+<section>
+<div class="card">
+<p>✨ A SPECIAL CELEBRATION ✨</p>
+<h1>Happy New Year</h1>
+<div class="year">2027</div>
+<h2>Dear Zaryab 💖</h2>
+<p>A new year, a new beginning, and a thousand beautiful possibilities.</p>
+<div class="heart">💗</div>
+<button onclick="document.getElementById('surprise').scrollIntoView({behavior:'smooth'})">
+Open Your Surprise ↓
+</button>
+</div>
+</section>
 
-💌
-TAP TO OPEN
-Wishing you a year of…
-🌟
-Big dreams
-and brave beginnings
-💛
-Real happiness
-in little moments
-🚀
-New success
-with every step
-🎉
-Beautiful memories
-all year long
-Make the sky sparkle ✨
-MADE WITH GOOD WISHES FOR ZARYAB · 2027
+<section id="surprise">
+<div class="card">
+<h2>💌 A Letter For You</h2>
+<p>Every new year brings a beautiful chance to start again.</p>
+<button onclick="document.getElementById('letter').style.display='block'">
+Open Your Letter ✨
+</button>
+<div id="letter">
+<h2>Dear Zaryab,</h2>
+<p>May 2027 fill your life with happiness, success, laughter and unforgettable memories.</p>
+<p>May every dream you have move one step closer, and may every day bring you a reason to smile.</p>
+<p>Never stop shining. Your best chapters are still waiting to be written.</p>
+<h2>Happy New Year! ❤️</h2>
+</div>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>✨ My Wishes For You ✨</h2>
+<p>🌟 Happiness in every moment</p>
+<p>💛 Success in every dream</p>
+<p>🎉 Beautiful memories all year</p>
+<p>🚀 New opportunities and adventures</p>
+<h1>2027</h1>
+<p>Make this year unforgettable, Zaryab!</p>
+<div class="heart">❤️</div>
+</div>
+</section>
+
+<script>
+for(let i=0;i<45;i++){
+ let s=document.createElement('div');
+ s.className='star';
+ s.textContent='✦';
+ s.style.left=Math.random()*100+'vw';
+ s.style.animationDelay=Math.random()*5+'s';
+ s.style.animationDuration=(3+Math.random()*5)+'s';
+ document.body.appendChild(s);
+}
+function fireworks(){
+ for(let i=0;i<45;i++){
+ let e=document.createElement('span');
+ e.textContent='✦';
+ e.style.cssText='position:fixed;z-index:5;left:'+Math.random()*100+
+ 'vw;top:'+Math.random()*80+'vh;color:'+['#ffe1a0','#ff9fc9','#b9d9ff'][i%3]+
+ ';font-size:20px;pointer-events:none';
+ document.body.appendChild(e);
+ e.animate([{transform:'scale(0)',opacity:1},{transform:'scale(2) translateY(-50px)',opacity:0}],{duration:1200});
+ setTimeout(()=>e.remove(),1200);
+ }
+}
+setInterval(fireworks,2500);
+fireworks();
+</script>
+</body>
+</html>
